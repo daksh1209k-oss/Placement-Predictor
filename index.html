@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>placementpredictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div id="box">
+        <h3>PLACEMENT PREDICTOR</h3>
+        <form class="student-form">
+            <label>Branch:</label>
+            <select name="branch">
+                <option value="" selected disabled>Select Branch</option>
+                <option>Electronics and Communication Engineering</option>
+                <option>Computer Science and Engineering</option>
+                <option>Civil Engineering</option>
+                <option>Information Technology</option>
+                <option>Electrical Engineering</option>
+                <option>Mechanical Engineering</option>
+                <option>Chemical Engineering</option>
+            </select>
+            <br><br>
+            <label>College Tier:</label>
+            <select name="tier">
+                <option value="" selected disabled>Select College Tier</option>
+                <option>Tier 1</option>
+                <option>Tier 2</option>
+                <option>Tier 3</option>
+            </select>
+            <br><br>
+            <label>CGPA:</label>
+            <input type="number" step="0.1" min="0" max="10" placeholder="Enter CGPA">
+            <br><br>
+
+            <label>Coding Skills (1-10):</label>
+            <input type="number" step="0.1" min="1" max="10" placeholder="Enter Skills Score">
+
+            <br><br>
+
+            <label>DSA Score(1-10):</label>
+            <input type="number" step="0.1" min="1" max="10" placeholder="Enter DSA Score">
+
+            <br><br>
+
+            <label>Aptitude Score (0-100):</label>
+            <input type="number" step="0.1" min="0" max="100" placeholder="Enter Aptitude Score">
+
+            <br><br>
+
+            <label>Communication Skills (0-10):</label>
+            <input type="number" step="0.1" min="0" max="10" placeholder="Enter Communication Score">
+
+            <br><br>
+
+            <label>Internships:</label>
+            <input type="number" min="0" placeholder="Enter Internship Count">
+
+            <br><br>
+
+            <label>Project Count:</label>
+            <input type="number" min="0" placeholder="Enter Project Count">
+
+            <br><br>
+
+            <label>Hackathons Participated:</label>
+            <input type="number" min="0" placeholder="Enter Hackathon Count">
+
+            <br><br>
+            <div id="button">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Clear">
+            </div>
+            
+
+        </form>
+    </div>
+    </main>
+</body>
+
+</html>
